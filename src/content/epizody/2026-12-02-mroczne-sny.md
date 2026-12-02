@@ -17,7 +17,8 @@ miejsca:
 odkrycia:
   - src/content/odkrycia/2026-12-02-pamietnik-vossa-veidela.md
   - src/content/odkrycia/2026-12-02-zapis-na-scianie-starego-kamieniołomu.md
-wydarzenia: []
+wydarzenia:
+  - src/content/wydarzenia/2026-12-02-mroczne-sny.md
 ---
 Nie oszczędzali nóg tej nocy. Odkąd Skirka opowiedziała im o przybyszach z południa, a znak trzech szponów nabrał nowego znaczenia, każda chwila zwłoki wydawała się krasnoludom niepotrzebnym wystawianiem przyjaciół na niebezpieczeństwo. Wędrowali przez Rude Wzgórza, to podążając traktem, to skracając sobie drogę przez las, przekraczając strumienie i wspinając się na zbocza, których za dnia zapewne woleliby uniknąć.
 
