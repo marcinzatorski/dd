@@ -1,7 +1,7 @@
 ---
 id: ep-003
 kolejnosc: 3
-oznaczenie: Epizod II (Część I)
+oznaczenie: Epizod III (Część I)
 tytul: Mroczne Sny
 ilustracja: /media/epizody/04-voss-sciek-y.png
 npc:
