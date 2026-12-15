@@ -1,5 +1,5 @@
 ---
-id: npc-011
+id: npc-018
 imie: Radomir Cierniwój
 tytul: Stary półelf z Łozin
 opis: |-
